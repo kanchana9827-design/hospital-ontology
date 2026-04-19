@@ -1,0 +1,42 @@
+QUERY1
+
+PREFIX hospital: <http://example.org/hospital-management#>
+SELECT ?patient ?name
+WHERE {
+  ?patient rdf:type hospital:Patient .
+  ?patient hospital:fullName ?name .
+}
+
+QUERY2
+
+PREFIX hospital: <http://example.org/hospital-management#>
+SELECT ?staff ?role
+WHERE {
+  ?staff rdf:type hospital:Staff .
+  ?staff hospital:staffRole ?role .
+}
+
+QUERY3
+
+PREFIX hospital: <http://example.org/hospital-management#>
+SELECT ?doctor
+WHERE {
+  ?doctor rdf:type hospital:Doctor .
+}
+
+QUERY4
+
+PREFIX hospital: <http://example.org/hospital-management#>
+SELECT ?patient ?appointment ?date
+WHERE {
+  ?patient hospital:hasAppointment ?appointment .
+  ?appointment hospital:appointmentDateTime ?date .
+}
+
+QUERY5
+
+PREFIX hospital: <http://example.org/hospital-management#>
+SELECT ?staffMember
+WHERE {
+  ?staffMember rdf:type hospital:Staff .
+}
